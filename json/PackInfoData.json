@@ -3,14 +3,14 @@
     "$schema": "http://json-schema.org/draft-07/schema#",
     "$id": "/PackInfoData.json",
     "x-format-version": "MISSING VERSION",
-    "x-minecraft-version": "1.26.60-beta.0",
-    "x-protocol-version": 2225,
+    "x-minecraft-version": "1.27.0-beta.0",
+    "x-protocol-version": 2269,
     "type": "object",
     "properties": {
         "CDN URL": {
             "description": "Optional CDN URL the client may download the pack from.",
             "type": "string",
-            "x-ordinal-index": 8
+            "x-ordinal-index": 9
         },
         "Content Identity": {
             "description": "Marketplace content identity for the pack.",
@@ -33,6 +33,12 @@
             "type": "boolean",
             "x-underlying-type": "boolean",
             "x-ordinal-index": 6
+        },
+        "Is Premium Pack": {
+            "description": "Whether this pack requires a premium entitlement.",
+            "type": "boolean",
+            "x-underlying-type": "boolean",
+            "x-ordinal-index": 8
         },
         "Is Ray Tracing Capable": {
             "description": "Whether this pack provides ray-tracing assets.",
@@ -64,6 +70,7 @@
         "Content Key",
         "Has Scripts",
         "Is Addon Pack",
+        "Is Premium Pack",
         "Is Ray Tracing Capable",
         "Pack Id Version",
         "Pack Size",

@@ -3,10 +3,17 @@
     "$schema": "http://json-schema.org/draft-07/schema#",
     "$id": "/ClientboundPlayAudioContentPacketPayload.json",
     "x-format-version": "MISSING VERSION",
-    "x-minecraft-version": "1.26.60-beta.0",
-    "x-protocol-version": 2225,
+    "x-minecraft-version": "1.27.0-beta.0",
+    "x-protocol-version": 2269,
     "type": "object",
     "properties": {
+        "Fade Out Seconds": {
+            "description": "For `Music` playback, the requested duration in seconds to fade out current music during the transition. Ignored for `Sound` and `ConcurrentMusic` playback.",
+            "type": "number",
+            "default": 0.0,
+            "x-underlying-type": "float",
+            "x-ordinal-index": 4
+        },
         "Play Sound": {
             "$ref": "./PlaySoundPacketPayload.json",
             "x-ordinal-index": 3

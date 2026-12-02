@@ -3,8 +3,8 @@
     "$schema": "http://json-schema.org/draft-07/schema#",
     "$id": "/MinecraftPacketIds.json",
     "x-format-version": "MISSING VERSION",
-    "x-minecraft-version": "1.26.60-beta.0",
-    "x-protocol-version": 2225,
+    "x-minecraft-version": "1.27.0-beta.0",
+    "x-protocol-version": 2269,
     "type": "string",
     "enum": [
         "KeepAlive",
@@ -151,7 +151,6 @@
         "PositionTrackingDBClientRequest",
         "DebugInfoPacket",
         "PacketViolationWarning",
-        "MotionPredictionHints",
         "TriggerAnimation",
         "CameraShake",
         "PlayerFogSetting",
@@ -159,8 +158,6 @@
         "ItemRegistryPacket",
         "ClientBoundDebugRendererPacket",
         "SyncActorProperty",
-        "AddVolumeEntityPacket",
-        "RemoveVolumeEntityPacket",
         "SimulationTypePacket",
         "NpcDialoguePacket",
         "EduUriResourcePacket",
@@ -226,7 +223,14 @@
         "ClientboundMatchmakingState",
         "ServerboundMatchmakingCancel",
         "ClientboundPlayAudioContent",
-        "ServerboundRegisterAudioContent"
+        "ServerboundRegisterAudioContent",
+        "Chat",
+        "ClientboundOnlineMusicPlaybackResponse",
+        "ServerboundRequestOnlineMusicPlayback",
+        "PlayerToggleArmorVisibilityRequestPacket",
+        "ClientboundMusicPlaybackFailure",
+        "VirtualContainerOpen",
+        "VirtualContainerClose"
     ],
     "x-underlying-type": "int32",
     "x-enum-binary-value": [
@@ -374,7 +378,6 @@
         154,
         155,
         156,
-        157,
         158,
         159,
         160,
@@ -382,8 +385,6 @@
         162,
         164,
         165,
-        166,
-        167,
         168,
         169,
         170,
@@ -449,6 +450,13 @@
         353,
         356,
         359,
-        360
+        360,
+        361,
+        363,
+        362,
+        364,
+        365,
+        366,
+        367
     ]
 }
