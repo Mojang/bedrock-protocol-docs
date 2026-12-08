@@ -3,8 +3,8 @@
     "$schema": "http://json-schema.org/draft-07/schema#",
     "$id": "/ClientboundTextureShiftPacketPayload.json",
     "x-format-version": "MISSING VERSION",
-    "x-minecraft-version": "1.27.0-beta.0",
-    "x-protocol-version": 2269,
+    "x-minecraft-version": "1.26.70-beta.0",
+    "x-protocol-version": 2259,
     "type": "object",
     "properties": {
         "Action ID": {
@@ -14,6 +14,13 @@
                 "Enum-as-Value"
             ],
             "x-ordinal-index": 0
+        },
+        "All Steps": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "x-ordinal-index": 4
         },
         "Collection Name": {
             "type": "string",
@@ -25,13 +32,13 @@
             "x-serialization-options": [
                 "Compression"
             ],
-            "x-ordinal-index": 4,
+            "x-ordinal-index": 5,
             "minimum": 0.0
         },
         "Enabled": {
             "type": "boolean",
             "x-underlying-type": "boolean",
-            "x-ordinal-index": 6
+            "x-ordinal-index": 7
         },
         "From Step": {
             "type": "string",
@@ -47,12 +54,13 @@
             "x-serialization-options": [
                 "Compression"
             ],
-            "x-ordinal-index": 5,
+            "x-ordinal-index": 6,
             "minimum": 0.0
         }
     },
     "required": [
         "Action ID",
+        "All Steps",
         "Collection Name",
         "Current Length In Ticks",
         "Enabled",
