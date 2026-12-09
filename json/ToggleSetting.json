@@ -1,0 +1,37 @@
+{
+    "title": "ToggleSetting",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "/ToggleSetting.json",
+    "x-format-version": "MISSING VERSION",
+    "x-minecraft-version": "1.27.0-beta.22",
+    "x-protocol-version": 2272,
+    "type": "object",
+    "properties": {
+        "default": {
+            "type": "boolean",
+            "x-underlying-type": "boolean",
+            "x-ordinal-index": 3
+        },
+        "name": {
+            "type": "string",
+            "x-ordinal-index": 1,
+            "pattern": "^(?:(?!^(minecraft):).)+:(?:.)+$",
+            "x-regex-flags": "ECMAScript,icase"
+        },
+        "text": {
+            "type": "string",
+            "x-ordinal-index": 2
+        },
+        "type": {
+            "$ref": "./SettingType.json",
+            "x-underlying-type": "uint8",
+            "x-ordinal-index": 0
+        }
+    },
+    "required": [
+        "default",
+        "name",
+        "text",
+        "type"
+    ]
+}

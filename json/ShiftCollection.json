@@ -1,0 +1,26 @@
+{
+    "title": "ShiftCollection",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "/ShiftCollection.json",
+    "x-format-version": "MISSING VERSION",
+    "x-minecraft-version": "1.27.0-beta.22",
+    "x-protocol-version": 2272,
+    "type": "object",
+    "properties": {
+        "Collection Name": {
+            "type": "string",
+            "x-ordinal-index": 0
+        },
+        "Steps": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "x-ordinal-index": 1
+        }
+    },
+    "required": [
+        "Collection Name",
+        "Steps"
+    ]
+}

@@ -3,8 +3,8 @@
     "$schema": "http://json-schema.org/draft-07/schema#",
     "$id": "/ServerboundDiagnosticsPacketPayload.json",
     "x-format-version": "MISSING VERSION",
-    "x-minecraft-version": "1.26.70-beta.0",
-    "x-protocol-version": 2259,
+    "x-minecraft-version": "1.27.0-beta.22",
+    "x-protocol-version": 2272,
     "type": "object",
     "properties": {
         "AvgBeginFrameTimeMS": {
@@ -52,11 +52,8 @@
             "x-underlying-type": "float",
             "x-ordinal-index": 8
         },
-        "Entity Diagnostics": {
-            "type": "array",
-            "items": {
-                "$ref": "./EntityDiagnosticTimingInfo.json"
-            },
+        "Entity System Diagnostics": {
+            "$ref": "./EntitySystemDiagnosticSummary.json",
             "x-ordinal-index": 10
         },
         "Memory Category Values": {
@@ -67,26 +64,12 @@
             "x-ordinal-index": 9,
             "maxItems": 111
         },
-        "System Categories": {
-            "type": "array",
-            "items": {
-                "$ref": "./SystemCategory.json"
-            },
-            "x-ordinal-index": 12
-        },
-        "System Diagnostics": {
-            "type": "array",
-            "items": {
-                "$ref": "./SystemDiagnosticTimingInfo.json"
-            },
-            "x-ordinal-index": 11
-        },
         "Whisker Scopes": {
             "type": "array",
             "items": {
                 "$ref": "./WhiskerScopeDataSummary.json"
             },
-            "x-ordinal-index": 13,
+            "x-ordinal-index": 11,
             "maxItems": 33
         }
     },
@@ -100,9 +83,8 @@
         "AvgRenderTimeMS",
         "AvgServerSimTickTimeMS",
         "AvgUnaccountedTimePercent",
-        "Entity Diagnostics",
+        "Entity System Diagnostics",
         "Memory Category Values",
-        "System Diagnostics",
         "Whisker Scopes"
     ]
 }

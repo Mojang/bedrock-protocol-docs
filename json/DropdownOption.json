@@ -1,0 +1,25 @@
+{
+    "title": "DropdownOption",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "/DropdownOption.json",
+    "x-format-version": "MISSING VERSION",
+    "x-minecraft-version": "1.27.0-beta.22",
+    "x-protocol-version": 2272,
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "x-ordinal-index": 0,
+            "minLength": 1
+        },
+        "text": {
+            "type": "string",
+            "x-ordinal-index": 1,
+            "minLength": 1
+        }
+    },
+    "required": [
+        "name",
+        "text"
+    ]
+}

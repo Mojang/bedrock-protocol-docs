@@ -1,0 +1,68 @@
+{
+    "title": "LightingAttributeData",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "/LightingAttributeData.json",
+    "x-format-version": "MISSING VERSION",
+    "x-minecraft-version": "1.27.0-beta.22",
+    "x-protocol-version": 2272,
+    "type": "object",
+    "properties": {
+        "ambientColor": {
+            "$ref": "./Color255RGB.json",
+            "x-ordinal-index": 9
+        },
+        "ambientIlluminance": {
+            "type": "number",
+            "x-underlying-type": "float",
+            "x-ordinal-index": 8
+        },
+        "emissiveDesaturation": {
+            "type": "number",
+            "x-underlying-type": "float",
+            "x-ordinal-index": 7
+        },
+        "flashColor": {
+            "$ref": "./Color255RGB.json",
+            "x-ordinal-index": 6
+        },
+        "flashIlluminance": {
+            "type": "number",
+            "x-underlying-type": "float",
+            "x-ordinal-index": 5
+        },
+        "moonColor": {
+            "$ref": "./Color255RGB.json",
+            "x-ordinal-index": 3
+        },
+        "moonIlluminance": {
+            "type": "number",
+            "x-underlying-type": "float",
+            "x-ordinal-index": 2
+        },
+        "operation": {
+            "default": "override",
+            "$ref": "./CompositeAttributeOperation.json",
+            "x-underlying-type": "int32",
+            "x-ordinal-index": 11
+        },
+        "orbitalOffsetDegrees": {
+            "type": "number",
+            "x-underlying-type": "float",
+            "x-ordinal-index": 4
+        },
+        "skyIntensity": {
+            "type": "number",
+            "x-underlying-type": "float",
+            "x-ordinal-index": 10
+        },
+        "sunColor": {
+            "$ref": "./Color255RGB.json",
+            "x-ordinal-index": 1
+        },
+        "sunIlluminance": {
+            "type": "number",
+            "x-underlying-type": "float",
+            "x-ordinal-index": 0
+        }
+    }
+}

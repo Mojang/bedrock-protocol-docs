@@ -3,8 +3,8 @@
     "$schema": "http://json-schema.org/draft-07/schema#",
     "$id": "/PassengerOfBlockArguments.json",
     "x-format-version": "MISSING VERSION",
-    "x-minecraft-version": "1.26.70-beta.0",
-    "x-protocol-version": 2259,
+    "x-minecraft-version": "1.27.0-beta.22",
+    "x-protocol-version": 2272,
     "type": "object",
     "properties": {
         "BlockPos": {
@@ -21,15 +21,14 @@
             "$ref": "./PassengerOfBlockArguments__EmoteType.json",
             "x-underlying-type": "uint8",
             "x-serialization-options": [
-                "Enum-as-Value"
+                "Enum-as-Value",
+                "Allow unknown enum values"
             ],
             "x-ordinal-index": 4
         },
         "Offset": {
             "$ref": "./Vec3.json",
-            "x-ordinal-index": 1,
-            "minimum": -5.0,
-            "maximum": 5.0
+            "x-ordinal-index": 1
         },
         "PackUUID": {
             "$ref": "./mce__UUID.json",
@@ -38,16 +37,12 @@
         "Rotation": {
             "type": "number",
             "x-underlying-type": "float",
-            "x-ordinal-index": 2,
-            "minimum": 0.0,
-            "maximum": 360.0
+            "x-ordinal-index": 2
         },
         "RotationLimit": {
             "type": "number",
             "x-underlying-type": "float",
-            "x-ordinal-index": 3,
-            "minimum": 0.0,
-            "maximum": 360.0
+            "x-ordinal-index": 3
         }
     },
     "required": [

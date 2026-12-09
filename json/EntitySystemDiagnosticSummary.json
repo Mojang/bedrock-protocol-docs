@@ -1,0 +1,39 @@
+{
+    "title": "EntitySystemDiagnosticSummary",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "/EntitySystemDiagnosticSummary.json",
+    "x-format-version": "MISSING VERSION",
+    "x-minecraft-version": "1.27.0-beta.22",
+    "x-protocol-version": 2272,
+    "type": "object",
+    "properties": {
+        "Entity Timings": {
+            "type": "array",
+            "items": {
+                "$ref": "./EntityDiagnosticTimingInfo.json"
+            },
+            "x-ordinal-index": 0,
+            "maxItems": 16384
+        },
+        "System Categories": {
+            "type": "array",
+            "items": {
+                "$ref": "./SystemCategory.json"
+            },
+            "x-ordinal-index": 2,
+            "maxItems": 1024
+        },
+        "System Timings": {
+            "type": "array",
+            "items": {
+                "$ref": "./SystemDiagnosticTimingInfo.json"
+            },
+            "x-ordinal-index": 1,
+            "maxItems": 8192
+        }
+    },
+    "required": [
+        "Entity Timings",
+        "System Timings"
+    ]
+}
